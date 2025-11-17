@@ -1,3 +1,7 @@
+#felice(03081250016)
+#felicia evelyn wongso(03081250019)
+#gaxel pumas yendi(03081250033)
+
 import pygame
 import sys
 import math
@@ -579,4 +583,5 @@ class Game:
 # Jalankan game jika file ini dieksekusi langsung
 if __name__ == "__main__":
     game = Game()
+
     game.run()
